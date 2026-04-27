@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>876 Island Cuisine — Jamaican Restaurant | Martinez, GA</title>
+  <meta name="description" content="876 Island Cuisine — Jamaican restaurant in Martinez, GA. Menu, reviews, hours, contact, directions, and order links." />
+  <style>
+    :root{--accent:#0b8f6b;--muted:#666;--bg:#f7f7f8;--card:#ffffff;--maxw:980px}
+    body{font-family:Inter,system-ui,Arial,sans-serif;line-height:1.45;color:#111;margin:0;background:var(--bg)}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:20px}
+    header{display:flex;gap:18px;align-items:center}
+    .logo{width:88px;height:88px;border-radius:8px;background:linear-gradient(135deg,#e6f7f1,#dff0ea);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:18px}
+    h1{margin:0;font-size:22px}
+    .meta{color:var(--muted);font-size:14px}
+    .badge{background:#fff;padding:8px;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,.05);display:inline-flex;gap:10px;align-items:center}
+    .top-actions{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+    a.btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px}
+    a.btn.ghost{background:#fff;color:var(--accent);border:1px solid #e6e6e6}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:18px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 1px 4px rgba(16,24,40,.04)}
+    .small{font-size:13px;color:var(--muted)}
+    .info-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:8px}
+    .hours{margin-top:8px}
+    .price{font-weight:700}
+    nav.tabs{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+    nav.tabs button{background:#f2f4f5;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+    nav.tabs button.active{background:var(--accent);color:#fff}
+    .content{margin-top:12px}
+    .menu-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+    .menu-item{background:#fff;padding:10px;border-radius:8px;border:1px dashed #f0f0f0}
+    .popular{display:inline-block;background:#fff3e0;color:#b85b00;padding:4px 8px;border-radius:999px;font-size:12px;margin-bottom:6px}
+    .photos{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .photo{width:100px;height:70px;background:#eee;border-radius:8px;display:inline-block}
+    .reviews-list{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+    .review{background:#fff;padding:12px;border-radius:8px;border-left:4px solid rgba(11,143,107,.06)}
+    .rating{background:var(--accent);color:#fff;padding:4px 8px;border-radius:8px;font-weight:700}
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}}
+    .map{height:180px;background:linear-gradient(#e9f6f0,#ffffff);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    .callout{display:flex;gap:12px;align-items:center}
+    .pill{background:#eef7f2;color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:600}
+    /* simple modal */
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.35)}
+    .modal.open{display:flex}
+    .modal .box{background:#fff;padding:18px;border-radius:12px;max-width:600px;width:92%}
+    .close{background:#eee;border:0;padding:6px 10px;border-radius:8px;cursor:pointer}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">876</div>
+      <div>
+        <h1>876 Island Cuisine</h1>
+        <div class="meta">Jamaican restaurant · <span
